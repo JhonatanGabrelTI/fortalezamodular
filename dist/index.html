@@ -1,91 +1,80 @@
-<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fortaleza Modular | Construção modular</title><link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;--o:#ff692e}body{margin:0;background:#f6f4ee;color:#191a19;font:16px Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button,input,select,textarea{font:inherit}button{background:none;border:0;padding:0}header,nav,.row,.logo,.pill,.controls,footer{display:flex;align-items:center;justify-content:space-between}main{position:relative;height:100svh;min-height:660px;background:#151718;color:white;overflow:hidden;padding:0 6%;display:flex;align-items:center}main>img,main:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s,transform 12s}main>img.on{opacity:1;transform:scale(1.06)}main:after{content:'';opacity:1;background:linear-gradient(90deg,#080b0ee0,transparent 75%),linear-gradient(#0006,transparent 30%,transparent 63%,#050606bf)}header,.row,article{z-index:1;position:relative}header,.row{position:absolute;left:6%;right:6%}header{top:0;height:105px;border-bottom:1px solid #ffffff42}.logo{gap:11px;font-size:21px;font-weight:800;letter-spacing:.3px}.logo small{display:block;font-size:10px;letter-spacing:6px;margin-top:3px}nav{gap:3vw;font-size:14px}nav a:hover,summary:hover{color:var(--o)}nav a:first-child:before,.label:before{content:'';display:inline-block;background:var(--o);width:7px;height:7px;border-radius:50%;margin-right:9px;vertical-align:2px}.pill{border:1px solid #ffffff99;border-radius:40px;padding:0 22px;height:48px;gap:22px;font-size:14px;font-weight:600;transition:.3s;width:fit-content}.pill:hover,.controls button:hover{background:white;color:#161616}.arrow{font-size:22px;font-weight:400}.hot{background:var(--o);border:none;color:#151515;height:57px;padding:0 26px;gap:36px;font-size:15px}.hot:hover{background:#ff925d}article{margin-top:30px;animation:rise .95s both}.label,aside,footer{font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:600}.label:before{width:38px;height:2px;vertical-align:3px;border-radius:0;margin-right:14px}h1,h2{font-size:clamp(80px,min(9vw,14vh),155px);font-weight:500;letter-spacing:-.075em;line-height:.92;margin:26px 0}b{color:var(--o);font-weight:inherit}p{line-height:1.55;font-size:18px}article p{max-width:415px;color:#eee;margin:0 0 30px}.row{bottom:5%}.controls{gap:12px}.controls button,.close{border-radius:100%;border:1px solid #ffffff88;width:48px;height:48px;font-size:23px;transition:.3s}.count{margin-left:16px;display:flex;align-items:center;gap:15px;font-size:13px}i{background:#ffffff50;width:105px;height:2px}i span{display:block;background:var(--o);width:33.33%;height:100%;transition:.5s}aside{text-align:right;font-size:10px;color:#ddd}strong{display:block;font-size:20px;letter-spacing:-.5px;text-transform:none;color:white;font-weight:500;margin-top:8px}section{padding:100px 6%}h2{font-size:clamp(48px,6vw,96px);margin-bottom:50px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.grid img{width:100%;aspect-ratio:1.12;object-fit:cover;object-position:65%;transition:.7s}.grid button{text-align:left;font-size:24px;letter-spacing:-1px}.grid button:hover img{transform:scale(1.06)}figure{margin:0 0 18px;overflow:hidden}#processo,footer{background:#191a19;color:white}details{border-top:1px solid #ffffff47}summary{cursor:pointer;padding:26px 0;font-size:clamp(21px,3vw,40px);list-style:none;letter-spacing:-.04em}summary:after{content:'+';float:right}details[open] summary:after{content:'−'}details p{max-width:620px;color:#ddd;margin-top:0}footer{padding:36px 6%}dialog{width:min(480px,94vw);padding:35px;border:none;border-radius:16px}dialog::backdrop{background:#000a;backdrop-filter:blur(6px)}.close{float:right;background:#eee;width:36px;height:36px}input,select,textarea{display:block;width:100%;padding:12px;margin:6px 0 18px;border:1px solid #ccc;border-radius:6px}textarea{height:150px}#menu{display:none}@keyframes rise{from{opacity:0;transform:translateY(28px)}}.show{animation:rise .8s both}
-@media(max-width:800px){header{height:82px}header .pill,nav{display:none}#menu{display:block;font-size:26px}nav.open{position:absolute;top:80px;display:grid;background:#181818;width:100%;padding:24px;gap:25px}header{z-index:3}h1{font-size:16vw}article p{font-size:16px;max-width:330px}main>img{object-position:61% center}main:after{background:linear-gradient(90deg,#000a,#0001),linear-gradient(#0005,transparent,#0008)}.grid{grid-template-columns:1fr;gap:36px}.count{display:none}section{padding:65px 6%}strong{font-size:16px}aside,.label{font-size:9px}.logo{font-size:18px}.logo small{letter-spacing:5px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important;transform:none!important}}
-</style><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="corporativo.css">
-<main id="inicio"><img class="on" fetchpriority="high" src="modular7.jpg" alt="Casa com pátio"><img src="modular0.jpg" alt="Fachada em contraste"><img src="modular3.jpg" alt="Módulo compacto"><img src="modular4.jpg" alt="Montagem em madeira"><img src="casa8.webp" alt="Pratt Homes · Texas"><img src="casa2.webp" alt="Casa em Risør"><img src="casa5.webp" alt="Casa em cedro"><img src="casa9.webp" alt="Casas em Northstowe"><header><a class="logo" href="#inicio"><img src="marca.svg" alt="Fortaleza Modular" width="110" height="78"></a><nav onclick="this.classList.remove('open')"><a href="#inicio">Início</a><a href="#projetos">Soluções</a><a href="#processo">Tecnologia</a><a href="#duvidas">Dúvidas</a><a href="#sobre">A empresa</a></nav><a target="_blank" rel="noopener" class="pill" href="https://wa.me/5543999881312?text=Ol%C3%A1%2C%20Fortaleza%20Modular%21%20Quero%20conversar%20sobre%20um%20projeto." aria-label="Conversar pelo WhatsApp"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21l1.4-5a9.5 9.5 0 1 1 3.6 3.8Z"/><path fill="currentColor" stroke="none" d="M8 6.8q-2 1.4-.8 4.1 2.1 4.4 6.9 6 3 .7 3.6-2.4l-3.4-1.7-1.4 1.5q-2.4-1.3-3.2-3.3l1.1-1.3-1.4-3Z"/></svg>WhatsApp</a><button id="menu" aria-label="Menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button></header>
-<article><div class="label">Fortaleza Modular</div>
-<h1><span>Construção</span><span>modular<b>.</b></span></h1>
-<p>Projetamos e construímos espaços modulares para empresas, moradias e hotelaria.</p>
-<div class="actions"><button class="pill hot" onclick="quote()">Solicitar orçamento <span class="arrow">↗</span></button><a href="#projetos">Ver soluções <span>↓</span></a></div></article>
-<div class="row"><div class="controls"><div class="count"><span id="num">01</span><i><span id="bar"></span></i>08</div><button id="pause" aria-label="Pausar apresentação">Ⅱ</button></div>
-<button class="feature" onclick="detail(current)"><aside aria-live="polite">Referência externa<strong id="title">Casa com pátio</strong></aside><span class="arrow">↗</span></button>
-<div class="controls"><button aria-label="Anterior" onclick="move(-1)">←</button><button aria-label="Próximo" onclick="move(1)">→</button></div></div></main>
-<section id="projetos"><div class="label">Galeria de referências</div><h2>Casas modulares pelo mundo<b>.</b></h2>
-<p class="notice">Referências de arquitetura e construção de terceiros. Selecione uma casa para ver os detalhes.</p><div class="filters" role="group" aria-label="Filtrar por tipo"></div><div class="grid"></div><p>Fontes das imagens de referência. Os projetos apresentados não são obras da Fortaleza Modular.</p><ul class="credits"><li>Casa com pátio · <a target="_blank" rel="noopener" href="https://www.ac-arquitetos.com/post/casas-modulares-vale-a-pena-investir">AC Arquitetos</a></li><li>Fachada em contraste · <a target="_blank" rel="noopener" href="https://www.santander.pt/salto/casas-modulares">Santander Portugal</a></li><li>Módulo compacto · <a target="_blank" rel="noopener" href="https://insights.made-in-china.com/pt/Mini-Modular-Homes-Vs-Traditional-Tiny-Houses-Which-Option-Meets-Your-Living-Needs_LAgfkHBFOmDY.html">Made-in-China</a></li><li>Montagem em madeira · <a target="_blank" rel="noopener" href="https://www.idealista.pt/news/imobiliario/habitacao/2023/01/03/55420-jovens-portugueses-procuram-casas-modulares-e-ecologicas-para-viver">idealista</a></li><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Pratt_Homes.jpg">Pratt Homes.jpg</a> · Brent Allison · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Brunt_modulhus_i_Risør.jpg">Brunt modulhus i Risør.jpg</a> · Peulle · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Modular_Exterior.jpg">Modular Exterior.jpg</a> · Riverview Homes, Inc. · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Urban_Splash_modular_houses,_Northstowe_(geograph_7426475).jpg">Urban Splash modular houses, Northstowe (geograph 7426475).jpg</a> · Hugh Venables / Geograph · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li></ul><small>Fotos do Wikimedia Commons convertidas para WebP, com redimensionamento e enquadramento responsivo. Cada foto mantém a licença indicada.</small></section>
-<section id="processo"><div class="label">Tecnologia construtiva</div><h2>Do projeto à montagem<b>.</b></h2>
-<div class="assembly"><svg viewBox="0 0 460 380" aria-label="Ilustração de montagem modular" role="img">
-<defs><g id="box" stroke="#ffc995" stroke-width="1.2" stroke-linejoin="round"><path fill="#513422" d="M0 0 180 80V166L0 86Z"/><path fill="#292b29" d="M180 80 280 36V122L180 166Z"/><path fill="#bb7043" d="M0 0 100 -44 280 36 180 80Z"/><path fill="#171e21" d="M10 14 170 85V152L10 81Z"/><path d="M50 32V99M90 50V117M130 68V135M196 73V159M212 66V152M228 59V145M244 52V138M260 45V131"/></g></defs>
-<path stroke="#ff9955" stroke-dasharray="4 5" fill="none" d="M24 256 234 164 436 254 226 346Z"/>
-<g id="parts"><use href="#box" x="181" y="120"/><use href="#box" x="77" y="166"/><use href="#box" x="129" y="57"/></g></svg></div>
-<details open><summary><b>01</b>　Estudo do terreno</summary><p>De onde vem o sol da manhã? Por onde entra o caminhão? Antes de desenhar a planta, avaliamos a luz, o relevo e o acesso ao terreno.</p></details>
-<details><summary><b>02</b>　Projeto e fabricação</summary><p>Com a planta definida, detalhamos a estrutura, as instalações e os acabamentos. A fabricação dos módulos pode avançar enquanto a equipe prepara a fundação no terreno.</p></details>
-<details><summary><b>03</b>　Transporte e montagem</summary><p>No terreno, a equipe posiciona e fixa cada módulo. Depois, conecta as redes de água e energia, finaliza as junções e faz a vistoria.</p></details></section>
-<section id="duvidas"><div class="label">Perguntas frequentes</div><h2>Antes de construir<b>.</b></h2>
-<details><summary>O que define o custo do projeto?</summary><p>Além da área, entram no orçamento os acabamentos, a fundação, o transporte e os equipamentos para a montagem. Informe a cidade e a metragem aproximada para iniciar a avaliação.</p></details>
-<details><summary>É possível ampliar depois?</summary><p>Sim, quando a estrutura e o terreno permitem. Se há planos de expansão, podemos prever os pontos de conexão e os espaços de circulação desde a primeira planta.</p></details>
-<details><summary>Como saber se o terreno é adequado?</summary><p>Avalie o desnível, o acesso para caminhões e a presença de obstáculos como postes e cabos. Fotos da rua e do lote ajudam na primeira conversa com a equipe.</p></details>
-</section><section id="sobre"><div class="label">Sobre nós</div><h2>Fortaleza Modular<b>.</b></h2><p style="max-width:650px">A Fortaleza Modular desenvolve projetos residenciais e comerciais com módulos produzidos em fábrica e montados no terreno. Nossa equipe planeja cada etapa, da distribuição dos ambientes à logística de entrega.</p><button class="pill hot" onclick="quote()">Conversar sobre meu projeto ↗</button></section><footer><a class="logo" href="#inicio"><img src="marca.svg" alt="Fortaleza Modular" width="110" height="78"></a><a target="_blank" rel="noopener" class="contact" href="https://wa.me/5543999881312?text=Ol%C3%A1%2C%20Fortaleza%20Modular%21%20Quero%20conversar%20sobre%20um%20projeto." aria-label="Conversar pelo WhatsApp"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21l1.4-5a9.5 9.5 0 1 1 3.6 3.8Z"/><path fill="currentColor" stroke="none" d="M8 6.8q-2 1.4-.8 4.1 2.1 4.4 6.9 6 3 .7 3.6-2.4l-3.4-1.7-1.4 1.5q-2.4-1.3-3.2-3.3l1.1-1.3-1.4-3Z"/></svg>(43) 99988-1312</a><a target="_blank" rel="noopener" class="float" href="https://wa.me/5543999881312?text=Ol%C3%A1%2C%20Fortaleza%20Modular%21%20Quero%20conversar%20sobre%20um%20projeto." aria-label="Conversar pelo WhatsApp"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21l1.4-5a9.5 9.5 0 1 1 3.6 3.8Z"/><path fill="currentColor" stroke="none" d="M8 6.8q-2 1.4-.8 4.1 2.1 4.4 6.9 6 3 .7 3.6-2.4l-3.4-1.7-1.4 1.5q-2.4-1.3-3.2-3.3l1.1-1.3-1.4-3Z"/></svg></a><a href="#inicio">Voltar ao topo ↑</a></footer>
-<dialog id="project"><button class="close" aria-label="Fechar" onclick="this.parentElement.close()">×</button><img alt=""><div class="label">Referência externa</div><h2></h2><p></p><div id="source"></div><button class="pill hot" onclick="this.parentElement.close();quote(selected)">Pedir orçamento com essa referência ↗</button></dialog><dialog id="budget"><button class="close" aria-label="Fechar" onclick="d.close()">×</button><h2 style="font-size:36px;margin:15px 0">Vamos conversar<b>?</b></h2><form><label>Referência<select id="ref"></select></label><label>Cidade e estado<input id="city" placeholder="Ex. Londrina, PR"></label><label>Área aproximada (m²)<input type="number" min="1" id="area" placeholder="A definir"></label><button class="pill hot"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21l1.4-5a9.5 9.5 0 1 1 3.6 3.8Z"/><path fill="currentColor" stroke="none" d="M8 6.8q-2 1.4-.8 4.1 2.1 4.4 6.9 6 3 .7 3.6-2.4l-3.4-1.7-1.4 1.5q-2.4-1.3-3.2-3.3l1.1-1.3-1.4-3Z"/></svg>Continuar no WhatsApp</button><small>Você poderá revisar a mensagem antes de enviar.</small></form></dialog>
-<script>
-const pics=['modular7.jpg', 'modular0.jpg', 'modular3.jpg', 'modular4.jpg','casa8.webp', 'casa2.webp', 'casa5.webp', 'casa9.webp'],names=['Casa com pátio', 'Fachada em contraste', 'Módulo compacto', 'Montagem em madeira','Pratt Homes · Texas', 'Casa em Risør', 'Casa em cedro', 'Casas em Northstowe'],q=s=>document.querySelector(s),d=q('#budget'),f=q('form');let current=0;
-const sectors=['Dois pavimentos','Dois pavimentos','Térreas','Em construção','Térreas','Dois pavimentos','Dois pavimentos','Conjuntos']
-for(const sector of ['Todos',...new Set(sectors)]){
- const btn=document.createElement('button')
- btn.textContent=sector
- btn.setAttribute('aria-pressed',sector==='Todos')
- btn.onclick=()=>{
- document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b===btn))
- document.querySelectorAll('.grid button').forEach((card,j)=>{
- card.hidden=sector!=='Todos'&&sectors[j]!==sector
- if(!card.hidden&&!reduce.matches)card.animate([{opacity:0,translate:'0 24px'},{opacity:1,translate:'0 0'}],{duration:460})
- })
- scrollEffects()
- }
- q('.filters').append(btn)
-}
-names.forEach((name,j)=>{q('.grid').innerHTML+='<button onclick="detail('+j+')"><figure><img src="'+pics[j]+'" alt=""></figure><small>'+sectors[j]+'</small>'+name+' <span>↗</span></button>';q('#ref').add(new Option(name,name))})
-q('#ref').add(new Option('Projeto personalizado'))
-const descriptions=['Dois volumes claros emolduram o pátio. As portas de vidro integram a sala à área externa.', 'A fachada combina painéis claros e escuros com detalhes em madeira no pavimento superior.', 'O módulo térreo combina revestimento de madeira, perfis escuros e uma entrada central.', 'Um guindaste auxilia a montagem dos painéis de madeira no pavimento superior.','Em Tyler, no Texas, a casa térrea da Pratt Homes combina telhados inclinados e uma entrada recuada entre duas alas.','Em Risør, na Noruega, a fachada de madeira une os dois pavimentos. O volume superior avança sobre a área de acesso.','Nesta casa da Riverview Homes, o revestimento de cedro acompanha as grandes janelas da fachada. A varanda se estende diante da sala.','Em Northstowe, na Inglaterra, o conjunto da Urban Splash mostra o uso de módulos em uma sequência de casas urbanas.']
-let selected=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,timer
-function detail(j){selected=j;const p=q('#project');q('#project img').src=pics[j];q('#project h2').textContent=names[j];q('#project p').textContent=descriptions[j];q('#source').innerHTML=document.querySelectorAll('.credits li')[j].innerHTML;p.showModal()}
-function schedule(){clearTimeout(timer);if(!paused)timer=setTimeout(()=>{if(scrollY<innerHeight&&!document.hidden&&!q('dialog[open]'))move(1);else schedule()},8500)}
-function move(step){
- current=(current+step+pics.length)%pics.length
- document.querySelectorAll('main>img').forEach((el,i)=>el.classList.toggle('on',i===current))
- q('#num').textContent='0'+(current+1);q('#bar').style.width=(current+1)*100/pics.length+'%'
- q('#title').textContent=names[current]
- if(!reduce.matches){
- q('.feature').animate([{opacity:.35,translate:'0 10px'},{opacity:1,translate:'0 0'}],{duration:700})
- }
- schedule()
-}
-function playback(){q('#pause').textContent=paused?'▶':'Ⅱ';q('#pause').ariaLabel=paused?'Reproduzir apresentação':'Pausar apresentação';schedule()}
-q('#pause').onclick=()=>{paused=!paused;playback()};playback()
-let startX
-q('main').ontouchstart=e=>startX=e.touches[0].clientX
-q('main').ontouchend=e=>{let delta=e.changedTouches[0].clientX-startX;if(Math.abs(delta)>60)move(delta<0?1:-1)}
-document.querySelectorAll('#processo details').forEach((el,j)=>el.ontoggle=()=>{if(el.open){document.querySelectorAll('#processo details').forEach(other=>{if(other!==el)other.open=false});q('.assembly').dataset.step=j}})
-q('.assembly').dataset.step=0
-function quote(j=pics.length){q('#ref').selectedIndex=j;f.hidden=false;d.showModal()}
-f.onsubmit=e=>{
-e.preventDefault()
-const message=['Olá, Fortaleza Modular! Quero solicitar um orçamento.', 'Referência: '+q('#ref').value,'Local: '+(q('#city').value.trim()||'a definir'),'Área: '+(q('#area').value?q('#area').value+' m²':'a definir')].join('\n')
-window.open('https://wa.me/5543999881312?text='+encodeURIComponent(message),'_blank','noopener')
-}
-const reduce=matchMedia('(prefers-reduced-motion: reduce)')
-function scrollEffects(){
- const y=scrollY
- q('.float').classList.toggle('visible',y>innerHeight*.62)
- if(reduce.matches)return
- if(y<innerHeight){q('article').style.translate='0 '+y*.17+'px';q('article').style.opacity=Math.max(0,1-y/innerHeight*1.5)}
- document.querySelectorAll('.grid img').forEach(img=>{
- const rect=img.parentElement.getBoundingClientRect()
- const offset=Math.min(1,Math.max(-1,(rect.top+rect.height/2-innerHeight/2)/innerHeight))
- img.style.translate='0 '+offset*9+'%'
- })
-}
-addEventListener('scroll',scrollEffects,{passive:true});scrollEffects()
-let observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}));document.querySelectorAll('section>*').forEach(el=>observer.observe(el))
-</script></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fortaleza Modular — Arquitetura e construção modular</title>
+<meta name="description" content="Conheça a construção modular da Fortaleza Modular. Explore referências residenciais e converse com nossa equipe sobre seu terreno.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="estilo.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header id="inicio">
+<div class="scenes">
+<img src="patio.webp" class="active" fetchpriority="high" alt="Sobrado com varanda e piscina">
+<img src="jardim.webp" alt="Casa térrea com varanda no jardim">
+<img src="refugio.webp" alt="Suíte compacta com fachada de vidro">
+</div>
+<div class="top">
+<a href="#inicio"><img class="logo" src="marca.svg" alt="Fortaleza Modular"></a>
+<nav id="nav"><a href="#empresa">A empresa</a><a href="#modelos">Modelos</a><a href="#processo">Como construímos</a><a href="#duvidas">Dúvidas</a></nav>
+<a class="pill outline" href="https://wa.me/5543999881312?text=Ol%C3%A1%2C%20Fortaleza%20Modular%21%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Fale conosco <span>↗</span></a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+</div>
+<div class="hero">
+<div class="tag">Fortaleza Modular</div>
+<h1><span>Arquitetura</span><span><em>modular.</em></span></h1>
+<a class="pill primary" href="#modelos">Explorar modelos <span>↓</span></a>
+</div>
+<div class="rail">
+<div class="tabs"><button aria-pressed="true"><small>01</small> Casa Pátio</button><button aria-pressed="false"><small>02</small> Casa Jardim</button><button aria-pressed="false"><small>03</small> Refúgio</button></div>
+<div class="arrows"><button id="pause" aria-label="Pausar apresentação">Ⅱ</button><button id="prev" aria-label="Modelo anterior">←</button><button id="next" aria-label="Próximo modelo">→</button></div>
+</div>
+</header>
+<main>
+<section id="empresa" class="split reveal">
+<div class="tag">A empresa</div>
+<div><h2>Onde começa<br>uma <em>casa?</em></h2>
+<p>Na Fortaleza Modular, começamos pela sua rotina. Onde a família se reúne? Que vista você quer ter ao acordar? As respostas orientam a planta, a posição das janelas e a ligação da casa com o terreno.</p>
+<p>Transformamos essa planta em módulos fabricados em ambiente controlado e montados no local da obra.</p>
+<a class="link" href="#processo">Conheça o processo <span>↘</span></a></div>
+</section>
+<section id="modelos">
+<div class="tag">Modelos residenciais</div>
+<h2>Três formas de <em>morar.</em></h2>
+<div class="cards">
+<button class="reveal"><figure><img loading="lazy" src="patio.webp" alt="Sobrado ao lado da piscina"></figure><small>01 / Dois pavimentos</small>Casa Pátio <span>↗</span></button>
+<button class="reveal"><figure><img loading="lazy" src="jardim.webp" alt="Varanda térrea voltada para o jardim"></figure><small>02 / Térrea</small>Casa Jardim <span>↗</span></button>
+<button class="reveal"><figure><img loading="lazy" src="refugio.webp" alt="Módulo compacto com portas de vidro"></figure><small>03 / Suíte independente</small>Refúgio <span>↗</span></button>
+</div>
+<p class="note">Modelos conceituais. Imagens ilustrativas adaptadas com IA a partir de referências externas.</p>
+</section>
+<section id="processo">
+<div class="tag">Como construímos</div>
+<h2>Da fábrica <em>ao terreno.</em></h2>
+<div class="build">
+<figure><img src="fabrica.webp" loading="lazy" alt="Estrutura de módulo na fábrica"><img loading="lazy" src="obra.webp" alt="Equipe posicionando um módulo com guindaste"></figure>
+<div><details open><summary>01　Projeto e fabricação</summary><p>Estudamos a implantação e os acessos do terreno. Com o projeto definido, a equipe prepara a estrutura, as instalações e os revestimentos na fábrica. A fundação pode avançar em paralelo.</p></details>
+<details><summary>02　Transporte e montagem</summary><p>Planejamos a rota e a posição do guindaste. No terreno, a equipe fixa os módulos à fundação, conecta as redes de água e energia e revisa os acabamentos.</p></details>
+<button class="link" data-quote>Planejar minha obra <span>↗</span></button></div></div>
+</section>
+<section id="duvidas" class="split reveal">
+<div><div class="tag">Dúvidas frequentes</div><h2>Antes de<br><em>construir.</em></h2></div>
+<div>
+<details><summary>Quanto custa uma casa modular?</summary><p>A área, os acabamentos, a fundação e a logística influenciam o valor. Para uma primeira conversa, informe a cidade e a metragem desejada.</p></details>
+<details><summary>Quanto tempo leva a construção?</summary><p>O prazo depende do projeto, das aprovações locais e das condições do lote. A equipe avalia essas etapas para montar o cronograma.</p></details>
+<details><summary>Posso ampliar a casa depois?</summary><p>Sim, se a estrutura e o terreno permitirem. Se você pensa em ampliar, vale prever já na primeira planta os pontos de ligação e a circulação entre os ambientes.</p></details>
+<details><summary>O que preciso saber sobre o terreno?</summary><p>Fotos da rua e do lote ajudam a avaliar declive, curvas de acesso e obstáculos para o transporte. A análise técnica também considera o solo e as regras do município.</p></details>
+</div></section>
+</main>
+<footer><div class="tag">Contato</div><h2>Vamos falar sobre<br><em>seu projeto?</em></h2><button class="pill primary" data-quote>Solicitar orçamento <span>↗</span></button>
+<div class="end"><img class="logo" src="marca.svg" alt="Fortaleza Modular"><a href="https://wa.me/5543999881312">WhatsApp　(43) 99988-1312</a><a href="#inicio">Topo ↑</a></div></footer>
+<a class="wa" aria-label="Conversar no WhatsApp" href="https://wa.me/5543999881312" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21l1.4-5a9.5 9.5 0 1 1 3.6 3.8Z"/><path fill="currentColor" stroke="none" d="M8 6.8q-2 1.4-.8 4.1 2.1 4.4 6.9 6 3 .7 3.6-2.4l-3.4-1.7-1.4 1.5q-2.4-1.3-3.2-3.3l1.1-1.3-1.4-3Z"/></svg></a>
+<dialog id="model"><button class="close" aria-label="Fechar">×</button><img alt=""><h2></h2><p></p><button class="pill primary" id="choose">Quero algo assim <span>↗</span></button></dialog>
+<dialog id="quote"><button class="close" aria-label="Fechar">×</button><h2>Seu projeto</h2>
+<form><label>Referência<select name="modelo"><option>Casa Pátio</option><option>Casa Jardim</option><option>Refúgio</option><option selected>Projeto personalizado</option></select></label>
+<label>Cidade e estado<input name="cidade" placeholder="Ex. Londrina, PR" maxlength="100"></label>
+<label>Área aproximada (m²)<input name="area" type="number" min="1" placeholder="A definir"></label>
+<button class="pill primary">Continuar no WhatsApp <span>↗</span></button><p class="note">Revise a mensagem no WhatsApp antes de enviar.</p></form></dialog>
+</body></html>
