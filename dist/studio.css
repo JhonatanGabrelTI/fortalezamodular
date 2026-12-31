@@ -14,3 +14,5 @@ dialog[open]{animation:rise .42s}#project{width:min(750px,94vw)}#project img{wid
 @supports not (animation-timeline:view()){.grid figure{animation:none}}
 @media(max-width:800px){header .pill{display:flex;font-size:0;gap:0;padding:9px;height:auto;margin-left:auto;margin-right:15px}.float{bottom:15px;right:14px;padding:12px}footer{padding-right:80px;font-size:9px;letter-spacing:1px}h1{font-size:15vw}dialog{padding:22px}}
 @media(prefers-reduced-motion:reduce){.grid figure{animation:none}}
+.logo img{display:block;width:110px;height:auto;filter:drop-shadow(0 2px 6px #0008)}footer{background:#0d0e15}footer .logo img{width:142px}header{height:108px}
+@media(max-width:800px){header{height:88px}header .logo img{width:94px}footer{flex-direction:column;padding:34px 6%;gap:24px}footer .logo img{width:130px}}
