@@ -46,11 +46,6 @@ function toggle(open){
 menu.onclick=()=>toggle(!one('nav').classList.contains('open'));
 one('nav').onclick=()=>toggle(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
-all('.build details').forEach((step,i)=>step.ontoggle=()=>{
-  if(!step.open)return;
-  all('.build details').forEach(other=>{if(other!==step)other.open=false});
-  one('.build').classList.toggle('install',i===1);
-});
 const model=one('#model'), quote=one('#quote');
 const copy=[
  'Os dois pavimentos se voltam para a piscina. Uma varanda coberta prolonga a sala e cria um lugar à sombra para receber amigos.',
